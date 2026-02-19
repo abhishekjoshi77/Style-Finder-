@@ -1,0 +1,10 @@
+gradio
+pandas
+numpy
+requests
+pillow
+torch
+torchvision
+scikit-learn
+openai
+python-dotenv
